@@ -66,11 +66,17 @@ Para adicionar um palestrante para a atividade, é necessário informar os segui
 
 ![Adicionando palestrante](https://s31.postimg.org/68lm4dpdn/Captura_de_tela_de_2016_07_10_20_27_12.png)
 
-Após adicionar um palestrante, a seção _Palestras_/_Workshop_ será atualizada.
+Após adicionar um palestrante e clicar em _Save Changes_, a seção _Palestras_/_Workshop_ será atualizada.
 
 ![Seção atualizada](https://s31.postimg.org/3of4sfg23/Captura_de_tela_de_2016_07_10_20_34_34.png)
 
+Também é possível excluir um palestrante adicionado ou reordenar a exibição dos palestrantes no site. Para isso basta utilizar os botões do canto superior do palestrante correspondente.
+
+![Editando palestrante](https://s31.postimg.org/atx6qmcmz/Captura_de_tela_de_2016_07_10_20_39_17.png)
+
 ##Editando Agenda
+Depois de contactar todos os palestrantes para definir tempo e ordem de apresentação, é hora de atualizar a agenda do evento.
+
 
 ##Editando Parceiros
 
