@@ -1,7 +1,3 @@
-Yay \o/
-
-Obrigado por se interessar em colaborar com o PythonRio. Neste wiki iremos descrever o processo de atualização do conteúdo do site. Caso você ainda não tenha configurado o projeto, leia o nosso [README](https://github.com/pythonrio/pythonrio.github.io/blob/master/README.md) para fazê-lo.
-
 #Iniciando
 Utilizamos o [Lektor](https://www.getlektor.com/) como gerenciador de conteúdo estático. Depois de seguir o passo-a-passo de configuração do projeto, execute no terminal:
 ```sh
