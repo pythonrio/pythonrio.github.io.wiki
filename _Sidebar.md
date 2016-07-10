@@ -1,0 +1,2 @@
+- [Iniciando](https://github.com/pythonrio/pythonrio.github.io/wiki/Site-PythonRio)
+- [Administrando](https://github.com/pythonrio/pythonrio.github.io/wiki/Administrando-o-PythonRio)
