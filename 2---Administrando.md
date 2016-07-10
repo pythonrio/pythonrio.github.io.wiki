@@ -32,14 +32,43 @@ A seção _Localização_ exibe um mapa. Essa seção somente é exibida quando 
 ##Editando link de Inscrições
 Para configurar as inscrições, basta preencher o campo _Inscrições_ com o link que irá redirecionar para as inscrições do evento.
 
-![https://s31.postimg.org/6yd9b0qor/Captura_de_tela_de_2016_07_10_19_35_13.png](Inscrições)
+![Inscrições](https://s31.postimg.org/6yd9b0qor/Captura_de_tela_de_2016_07_10_19_35_13.png)
 
 Quando este campo não é preenchido, o botão de inscrições exibe apenas um texto informativo.
+
 ![Botão de inscrições](https://s32.postimg.org/jegenxkkl/Captura_de_tela_de_2016_07_10_19_37_50.png)
 
 ##Editando link de Call for papers
+Para configurar o Call for papers, basta preencher o campo _Call for Papers_ com o link que irá redirecionar para as submissões de atividades para o evento.
 
-##Editando Palestrantes
+![Call for papers](https://s32.postimg.org/z42kkszkl/Captura_de_tela_de_2016_07_10_19_49_13.png)
+
+A seção _Palestras_ somente é exibida quando o campo _Call for Papers_ é preenchido ou quando é informado algum palestrante.
+
+![Seção call for papers com link de submissões](https://s32.postimg.org/67f0ol8qd/Captura_de_tela_de_2016_07_10_19_51_45.png)
+
+##Adicionando atividades
+O encontro pode possuir dois tipos de atividades: workshops e/ou palestras. __Antes de adicionar qualquer informação no admin dessas seções, copie as fotos dos instrutores e palestrantes para a pasta _content_ na raiz do projeto__. Para melhor exibição no layout, as fotos devem possuir a mesma medida de altura e largura.
+
+###Workshops e Palestras
+Para adicionar um workshop/palestra, basta clicar no botão _Add Block: Palestrante_ dentro da seção correspondente.
+
+![Adicionando workshops](https://s31.postimg.org/j8gy9em7v/Captura_de_tela_de_2016_07_10_19_55_24.png)
+
+####Gerenciando palestrantes
+Para adicionar um palestrante para a atividade, é necessário informar os seguintes dados:
+- Speaker talk: Título da palestra/workshop;
+- Speaker name: Nome do palestrante;
+- Speaker @: do palestrante;
+- Speaker link: Link que redirecione ao palestrante (Ex: perfil de rede social, github, site pessoal, etc.)
+- Speaker bio: Breve descrição da palestra;
+- Speaker photo: Foto do palestrante. Este select irá carregar todas as fotos disponíveis na pasta _content_ na raiz do projeto.
+
+![Adicionando palestrante](https://s31.postimg.org/68lm4dpdn/Captura_de_tela_de_2016_07_10_20_27_12.png)
+
+Após adicionar um palestrante, a seção _Palestras_/_Workshop_ será atualizada.
+
+![Seção atualizada](https://s31.postimg.org/3of4sfg23/Captura_de_tela_de_2016_07_10_20_34_34.png)
 
 ##Editando Agenda
 
