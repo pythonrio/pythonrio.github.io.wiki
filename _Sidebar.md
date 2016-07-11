@@ -9,5 +9,5 @@
  1. [Editando link de call for papers](https://github.com/pythonrio/pythonrio.github.io/wiki/Editando-link-de-Call-for-papers)
  1. [Editando palestras e workshops](https://github.com/pythonrio/pythonrio.github.io/wiki/Editando-palestras-workshops)
  1. [Editando agenda do dia do evento](https://github.com/pythonrio/pythonrio.github.io/wiki/Editando-agenda-do-dia-do-encontro)
- 1. [Editando parceiros](https://github.com/pythonrio/pythonrio.github.io/wiki/2---Administrando#editando-parceiros)
+ 1. [Editando parceiros](https://github.com/pythonrio/pythonrio.github.io/wiki/Editando-parceiros)
  1. [Arquivando um evento passado](https://github.com/pythonrio/pythonrio.github.io/wiki/Arquivando-um-encontro-passado)
