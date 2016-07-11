@@ -1,4 +1,3 @@
-##Editando Local
 Para editar o próximo local do evento, basta editar os valores dos campos:
 - Local: Corresponde ao nome da instituição que irá receber a edição do evento (ex: Infnet, SENAC, etc.).
 - Endereço: Logradouro da instituição que irá receber o evento.
