@@ -11,7 +11,3 @@ http://127.0.0.1:5000/
 ![Site local do PythonRio](https://s32.postimg.org/3utafgbg5/Captura_de_tela_de_2016_07_10_19_07_07.png)
 
 
-
-Para sair do admin e conferir as modificações realizadas, basta clicar no link _Meetup PythonRio_ no canto superior esquerdo.
-
-![Saindo do admin](https://s32.postimg.org/bf1t5w3d1/Captura_de_tela_de_2016_07_10_19_22_04.png)
