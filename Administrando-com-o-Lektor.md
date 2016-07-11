@@ -1,6 +1,6 @@
 Agora, vamos começar a editar o conteúdo do site.
 
-#Admin
+###Admin
 O Lektor possui uma área administrativa que facilita a edição dos dados dinâmicos do site. Para acessá-lo, basta clicar no ícone de lápis no canto superior direito do browser.
 
 ![Ícone Editar](https://s31.postimg.org/jd3pm2mh7/Captura_de_tela_de_2016_07_10_19_12_04.png)
