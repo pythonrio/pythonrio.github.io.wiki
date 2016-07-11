@@ -1,4 +1,3 @@
-#Conhecendo o Lektor
 Utilizamos o [Lektor](https://www.getlektor.com/) como gerenciador de conteúdo estático. Depois de seguir o passo-a-passo de configuração do projeto, execute no terminal:
 ```sh
 lektor server
